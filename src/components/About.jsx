@@ -1,4 +1,4 @@
-import profileImg from '../assets/1786846985966.png'
+
 import { useLanguage } from '../context/useLanguage'
 import SectionHeading from './ui/SectionHeading'
 import SectionWrapper from './ui/SectionWrapper'
@@ -18,12 +18,10 @@ function About() {
 
       <div className="grid grid-cols-1 items-start gap-6 md:grid-cols-12">
         <SurfaceCard className="p-4 sm:p-5 md:col-span-4" hover={false}>
-          <div className="mx-auto w-full max-w-[260px] overflow-hidden rounded-xl border border-[var(--line-strong)] bg-[var(--elevated)] sm:max-w-[300px] md:max-w-full">
-            <img
-              src={profileImg}
-              alt="Preethi V"
-              className="block h-auto w-full object-contain"
-            />
+          <div className="mx-auto flex aspect-square w-full max-w-[260px] items-center justify-center overflow-hidden rounded-xl border border-[var(--line-strong)] bg-[var(--elevated)] text-center sm:max-w-[300px] md:max-w-full">
+            <span className="font-medium text-[var(--muted)]">
+              Preethi V
+            </span>
           </div>
 
           <div className="mt-5 space-y-3.5 px-1 pb-1">
@@ -75,3 +73,4 @@ function About() {
 }
 
 export default About
+
