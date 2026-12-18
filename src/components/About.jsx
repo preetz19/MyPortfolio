@@ -1,5 +1,5 @@
 
-import profileImg from '../assets/Pinky'
+import profileImg from '../assets/Pinky.png'
 import { useLanguage } from '../context/useLanguage'
 import SectionHeading from './ui/SectionHeading'
 import SectionWrapper from './ui/SectionWrapper'
@@ -76,5 +76,6 @@ function About() {
 }
 
 export default About
+
 
 
