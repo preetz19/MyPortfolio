@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  :root {
+    --bg: #0b0b0b;
+    --bg-alt: #101010;
+    --surface: #161616;
+    --elevated: #121212;
+    --hover: #1e1e1e;
+    --line: #262626;
+    --line-strong: #2e2e2e;
+    --fg: #f3f3f3;
+    --fg-secondary: #d0d0d0;
+    --muted: #bdbdbd;
+    --accent: #60a5fa;
+    --btn-bg: #f3f3f3;
+    --btn-fg: #0b0b0b;
+    --nav-bg: rgba(22, 22, 22, 0.85);
+    --nav-shadow: 0 8px 30px -12px rgba(0, 0, 0, 0.9), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  }
+
+  :root.light {
+    --bg: #ffffff;
+    --bg-alt: #f8fafc;
+    --surface: #f8fafc;
+    --elevated: #f1f5f9;
+    --hover: #e2e8f0;
+    --line: #e2e8f0;
+    --line-strong: #cbd5e1;
+    --fg: #0f172a;
+    --fg-secondary: #334155;
+    --muted: #475569;
+    --accent: #2563eb;
+    --btn-bg: #0f172a;
+    --btn-fg: #ffffff;
+    --nav-bg: rgba(248, 250, 252, 0.88);
+    --nav-shadow: 0 8px 30px -12px rgba(15, 23, 42, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    color-scheme: dark;
+    font-size: 16px;
+  }
+
+  html.light {
+    color-scheme: light;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: 1.65;
+    overflow-x: hidden;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  [id] {
+    scroll-margin-top: 5.5rem;
+  }
+}
+
+.section-label {
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.surface-card {
+  background-color: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+}
+
+.section-container {
+  width: 100%;
+  max-width: 72rem;
+  margin-inline: auto;
+  padding: 3.75rem 1.25rem;
+}
+
+/* Tablet layout */
+@media (min-width: 640px) {
+  body {
+    font-size: 1.03125rem;
+  }
+
+  .section-container {
+    padding: 4.5rem 1.5rem;
+  }
+}
+
+/* Desktop & laptop layout */
+@media (min-width: 1024px) {
+  body {
+    font-size: 1.0625rem;
+  }
+
+  .section-container {
+    padding: 5.5rem 2rem;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--line-strong);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--muted);
+}
